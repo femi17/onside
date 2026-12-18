@@ -125,8 +125,10 @@ p { color: var(--ink); }
   width: 56px; height: 56px; border-radius: 13px; display: grid; place-items: center;
   overflow: hidden; flex: none;
 }
-.p-logo-loota { background: #fff; border: 1px solid var(--border); }
-.p-logo-loota img { width: 74%; height: auto; display: block; }
+/* product app icons are full-bleed square tiles, self-hosted in /logos so a product site's
+   asset rename can never blank the card again */
+.p-logo-loota, .p-logo-img { background: var(--surface); }
+.p-logo-loota img, .p-logo-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .p-logo-roomy {
   background: linear-gradient(150deg, #116A4E, #0C513C); color: #EAF3EC;
   font-size: 26px; font-weight: 700; line-height: 1;

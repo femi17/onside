@@ -7,7 +7,7 @@ build step, no dependencies, and it does not touch the Onside Next.js app (the r
 excludes this folder).
 
 ## Pages
-- `index.html` — company home: who Thinka is, what it does, its solutions (Loota, Onside, more),
+- `index.html` — company home: who Thinka is, what it does, its solutions (Loota, Onside, Roomy, BusBuzz, more),
   and a Payments section explaining how we accept payments (Paystack) and what payments are for.
 - `terms.html` — Terms of Service, incl. a Payments & Paystack clause (company-wide).
 - `privacy.html` — Privacy Policy, incl. a Payment data & Paystack section (company-wide).
